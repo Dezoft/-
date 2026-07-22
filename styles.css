@@ -80,3 +80,86 @@ header {
     border-radius: 20px;
     border: #C5A059 2px solid;
 }
+
+.features__title p {
+    color: #666666;
+    text-align: center;
+    max-width: 715px;
+}
+
+.features__title p:first-child {
+    color: #A00000;
+    font-size: 22px;
+}
+
+.features__title span {
+    color: #C5A059;
+}
+
+.features__title h1 {
+    border-bottom: #C5A059 solid 2px;
+    max-width: fit-content;
+    color: white;
+    font-size: 48px;
+    margin-top: -2px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.features__title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.features {
+    background-color: #111111;
+    background-image: url('Images/Features/BG.png');
+    padding-block: 100px;
+    border-bottom: #C5A059 solid 2px;
+}
+
+.features__container {
+    max-width: 1280px;
+    margin: auto;
+}
+
+.features__cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 24px;
+    gap: 22px;
+}
+
+.features__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #111111;
+    border: #C5A059 solid 2px;
+    padding: 40px;
+    text-align: center;
+    width: 303px;
+}
+
+.features__card img {
+    padding: 15px;
+    background-color: #111111;
+    border: #C5A059 solid 2px;
+    margin-bottom: 41px;
+}
+
+.features__card p:first-of-type {
+    color: #C5A059;
+    font-size: 16px;
+    margin-bottom: 17px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.features__card p:last-of-type {
+    width: 253px;
+    color: #666666;
+}
