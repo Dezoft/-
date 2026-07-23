@@ -163,3 +163,165 @@ header {
     width: 253px;
     color: #666666;
 }
+
+.menu {
+    background-color: #111111;
+    padding-bottom: 100px;
+    border: #C5A059 solid 2px;
+    background-image: url("Images/Menu/Menu-BG.png");
+}
+
+.menu__title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu__title p:first-child {
+    color: #A00000;
+    margin-top: 100px;
+    font-size: 20px;  
+}
+
+.menu__title h1 {
+    margin-top: -2px;
+    font-size: 48px;
+    color: white;
+    border-bottom: #C5A059 2px solid;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+.menu__title span {
+    color: #C5A059
+}
+
+.menu__title p:last-child {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.menu__select {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+
+.menu__select button {
+    color: #666666;
+    background-color: #111111;
+    border: none;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.menu__select button.active {
+    border-bottom: #C5A059 solid 2px;
+}
+
+.menu__container {
+    max-width: 1280px;
+    display: flex;
+    margin: auto;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu__items {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu__card {
+    display: flex;
+    flex-direction: column;
+    flex: 0 1 403px;
+    background-color: #111111;
+    border: #666666 2px solid;
+}
+
+.menu__card img {
+    border-bottom: #666666 solid 2px;
+}
+
+.food__weight {
+    position: absolute;
+    background-color: #111111;
+    color: white;
+    border: #666666 solid 2px;
+    padding: 5px;
+    right: 20px;
+    top: 183px;
+}
+
+.food__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.food__name {
+    color: white;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 16px;
+}
+
+.chinese__name {
+    color: #C5A059;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 9px;
+    margin-bottom: 21px;
+}
+
+.food__description {
+    text-align: center;
+    max-width: 357px;
+    color: #666666;
+    font-size: 14px;
+    padding-bottom: 46px;
+    border-bottom: #666666 solid 2px;
+}
+
+.food__price__title {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.price {
+    color: #666666;
+    font-size: 18px;
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.food__price {
+    color:#C5A059;
+    font-size: 18px;
+    margin-bottom: 22px;
+    padding-top: 20px;
+}
+
+.buy__button {
+    margin-left: 138px;
+    margin-block: 20px;
+    font-size: 18px;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #C5A059;
+    border-radius: 4px;
+    font-weight: 700;
+}
