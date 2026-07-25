@@ -167,7 +167,7 @@ header {
 .menu {
     background-color: #111111;
     padding-bottom: 100px;
-    border: #C5A059 solid 2px;
+    border-bottom: #C5A059 solid 2px;
     background-image: url("Images/Menu/Menu-BG.png");
 }
 
@@ -214,7 +214,7 @@ header {
 
 .menu__select button {
     color: #666666;
-    background-color: #111111;
+    background-color: rgba(0, 0, 0, 0);
     border: none;
     font-size: 15px;
     font-weight: 700;
@@ -275,6 +275,7 @@ header {
     text-transform: uppercase;
     font-weight: 700;
     margin-top: 16px;
+    text-align: center;
 }
 
 .chinese__name {
@@ -316,7 +317,8 @@ header {
 }
 
 .buy__button {
-    margin-left: 138px;
+    margin-left: auto;
+    margin-right: 22px;
     margin-block: 20px;
     font-size: 18px;
     padding-left: 30px;
