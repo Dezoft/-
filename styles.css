@@ -327,3 +327,129 @@ header {
     border-radius: 4px;
     font-weight: 700;
 }
+
+.information__and__form {
+    padding-block: 150px;
+    background-color: #111;
+    background-image: url("Images/Form/Form_BG.png");
+    background-size: cover;
+    border-bottom: #C5A059 2px solid;
+}    
+
+.information__and__form__container {
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 180px;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+}
+
+.about__company {
+    color: #C5A059;
+    font-size: 12;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.history__title {
+    color: white;
+    font-size: 48px;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding-bottom: 30px;
+    border-bottom: #A00000 2px solid;
+    max-width: fit-content;
+    
+}
+
+.history__title span {
+    color: #C5A059;
+}
+
+.history__part__one {
+    margin-top: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #666666;
+    max-width: 680px;
+}
+
+.history__part__two {
+    margin-top: 16px;
+    font-size: 14px;
+    max-width: 680px;
+    font-weight: 700;
+    color: #666666;
+}
+
+.history__ending {
+    margin-top: 60px;
+    color: #C5A059;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    background-color: #111111;
+    border: #C5A059 solid 2px;
+    padding: 25px 34px;
+    height: fit-content;
+    align-self: center;
+}
+
+.form__title {
+    color:#C5A059;
+    font-size: 16px;
+    font-size: 700;
+    text-transform: uppercase;
+}
+
+.form__subtitle {
+    color: #666666;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-top: 10px;
+    color: #666666;
+    font-weight: 700;
+
+}
+
+input {
+    margin-bottom: 20px;
+    height: 30px;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+
+input[type="submit"] {
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    background-color: #C5A059;
+}
+
+form p {
+    text-align: center;
+    color: #666;
+    margin-top: 20px;
+}
