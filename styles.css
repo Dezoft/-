@@ -342,24 +342,25 @@ header {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    gap: 180px;
+    gap: 90px;
 }
 
 .information {
     display: flex;
     flex-direction: column;
+    max-width: 640px;
 }
 
 .about__company {
     color: #C5A059;
-    font-size: 12;
+    font-size: 12px;
     font-weight: 700;
     text-transform: uppercase;
 }
 
 .history__title {
     color: white;
-    font-size: 48px;
+    font-size: 42px;
     text-transform: uppercase;
     font-weight: 700;
     padding-bottom: 30px;
@@ -377,13 +378,11 @@ header {
     font-size: 14px;
     font-weight: 700;
     color: #666666;
-    max-width: 680px;
 }
 
 .history__part__two {
     margin-top: 16px;
     font-size: 14px;
-    max-width: 680px;
     font-weight: 700;
     color: #666666;
 }
@@ -408,7 +407,7 @@ header {
 .form__title {
     color:#C5A059;
     font-size: 16px;
-    font-size: 700;
+    font-weight: 700;
     text-transform: uppercase;
 }
 
@@ -448,8 +447,12 @@ input[type="submit"] {
     background-color: #C5A059;
 }
 
+input[type="text"], input[type="email"] {
+    padding-left: 15px;
+}
+
 form p {
     text-align: center;
     color: #666;
-    margin-top: 20px;
+    margin-top: 5px;
 }
