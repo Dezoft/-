@@ -115,6 +115,7 @@ header {
 .features {
     background-color: #111111;
     background-image: url('Images/Features/BG.png');
+    background-size: cover;
     padding-block: 100px;
     border-bottom: #C5A059 solid 2px;
 }
@@ -169,6 +170,7 @@ header {
     padding-bottom: 100px;
     border-bottom: #C5A059 solid 2px;
     background-image: url("Images/Menu/Menu-BG.png");
+    background-size: cover;
 }
 
 .menu__title {
