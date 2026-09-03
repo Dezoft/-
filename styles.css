@@ -493,3 +493,15 @@ footer {
     color: inherit;
     text-decoration: none;
 }
+
+#main__href {
+    scroll-margin-top: 100px;
+}
+
+#features__href {
+    scroll-margin-top: 110px;
+}
+
+#menu__href {
+    scroll-margin-top: 102px;
+}
