@@ -16,10 +16,16 @@
             <div id="main__href" class="header__controls">
                 <div class="header__info">
                     <p class="header__title">Бронирование и доставка</p>
-                    <a class="header__city__number" href="https://vsuk_kutai/pozvoni_i_otsosi">73-70-70</a>
-                    <a class="header__phone__number" href="wdadaw">+7 (914) 123-45-67</a>
+                    <a class="header__city__number" href="tel:+73770770">73-70-70</a>
+                    <a class="header__phone__number" href="tel:+79141234567">+7 (914) 123-45-67</a>
                 </div>
-                <a class="header__order__button" href="dawdadwada">Заказать звонок</a>
+                <div class="cart__container" id="cart__container">
+                    <img class="cart__img" src="Images/Header/cart.png">
+                    <span class="cart__badge" id="cart__count">0</span>
+                </div>
+                <button type="button" class="scroll__top__button" id="scroll__top__button" aria-label="Наверх страницы">
+                    <img class="scroll__top__button" src="Images/Header/arrow.png">
+                </button>
             </div>
         </div>
     </header>
@@ -63,13 +69,13 @@
                     <p>Выберите изысканные блюда из нашего меню. Все блюда готовятся свежими, непосредственно после получения заказа, с соблюдением традиционной рецептуры.</p>
                 </div>
                 <div class="menu__select">
-                    <button class="active">Все</button>
-                    <button>Горячие блюда</button>
-                    <button>Салаты и закуски</button>
-                    <button>Рис и лапша</button>
+                    <button class="active" data-filter="all">Все</button>
+                    <button data-filter="hot">Горячие блюда</button>
+                    <button data-filter="salad">Салаты и закуски</button>
+                    <button data-filter="rice">Рис и лапша</button>
                 </div>
                 <div class="menu__items">
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="hot">
                         <div class="food__info">
                             <img src='Images/Menu/Габаджоу.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">350г</p>
@@ -83,7 +89,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="hot">
                         <div class="food__info">
                             <img src='Images/Menu/Курица кунг-пао.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">320г</p>
@@ -97,7 +103,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="hot">
                         <div class="food__info">
                             <img src='Images/Menu/Говядина с чёрным перцем.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">300г</p>
@@ -111,7 +117,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="hot">
                         <div class="food__info">
                             <img src='Images/Menu/Свиная рулька в соевом соусе.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">600г</p>
@@ -125,7 +131,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="hot">
                         <div class="food__info">
                             <img src='Images/Menu/Тушёные бараньи рёбра.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">500г</p>
@@ -139,7 +145,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="salad">
                         <div class="food__info">
                             <img src='Images/Menu/Салат из морепродуктов.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">250г</p>
@@ -153,7 +159,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="salad">
                         <div class="food__info">
                             <img src='Images/Menu/Битые огурцы.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">200г</p>
@@ -167,7 +173,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="hot">
                         <div class="food__info">
                             <img src='Images/Menu/Креветки с соусом.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">250г</p>
@@ -181,7 +187,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="rice">
                         <div class="food__info">
                             <img src='Images/Menu/Жареная лапша с морепродуктами.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">350г</p>
@@ -195,7 +201,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="rice">
                         <div class="food__info">
                             <img src='Images/Menu/Рис с яйцом.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">250г</p>
@@ -209,7 +215,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="rice">
                         <div class="food__info">
                             <img src='Images/Menu/Лапша с говядиной.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">350г</p>
@@ -223,7 +229,7 @@
                             <button class="buy__button">Купить</button>
                         </div>
                     </div>
-                    <div class="menu__card">
+                    <div class="menu__card" data-category="hot">
                         <div class="food__info">
                             <img src='Images/Menu/Утка по-пекински.png' width="403" height="238" alt="Габаджоу">
                             <p class="food__weight">1800г</p>
@@ -275,5 +281,6 @@
             </div> 
         </div>
     </footer>
+    <script src="cart.js" defer></script>
 </body>
 </html>
